@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Binary Translator – Binary to Text & Text to Binary | toolskits.github.io</title>
+
+<meta name="description" content="Free Binary Translator by toolskits.github.io. Convert Binary to Text (ASCII) and Text to Binary instantly. Fast, secure, and accurate online tool.">
+<meta name="keywords" content="binary translator, binary to text, text to binary, ascii converter, binary decoder, binary encoder">
+
+<style>
+:root {
+  --bg: #0f172a;
+  --card: rgba(255,255,255,0.08);
+  --border: rgba(255,255,255,0.15);
+  --accent: #38bdf8;
+  --text: #e5e7eb;
+}
+
+* {
+  box-sizing: border-box;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont;
+}
+
+body {
+  margin: 0;
+  background: linear-gradient(135deg, #020617, #0f172a);
+  color: var(--text);
+}
+
+/* HEADER */
+header {
+  padding: 30px;
+  text-align: center;
+  background: radial-gradient(circle at top, #0ea5e9, transparent);
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2.5rem;
+}
+
+header p {
+  opacity: 0.85;
+}
+
+/* MAIN CARD */
+.container {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 25px;
+  background: var(--card);
+  backdrop-filter: blur(14px);
+  border-radius: 18px;
+  border: 1px solid var(--border);
+  box-shadow: 0 30px 80px rgba(0,0,0,0.5);
+}
+
+/* INPUTS */
+textarea {
+  width: 100%;
+  min-height: 140px;
+  background: rgba(0,0,0,0.3);
+  border: 1px solid var(--border);
+  color: var(--text);
+  padding: 15px;
+  border-radius: 12px;
+  resize: vertical;
+  font-size: 15px;
+}
+
+textarea:focus {
+  outline: none;
+  border-color: var(--accent);
+}
+
+/* BUTTONS */
+.buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 15px 0;
+}
+
+button {
+  flex: 1;
+  padding: 12px;
+  background: linear-gradient(135deg, #0ea5e9, #38bdf8);
+  border: none;
+  border-radius: 10px;
+  color: #020617;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button.secondary {
+  background: rgba(255,255,255,0.15);
+  color: var(--text);
+}
+
+button:hover {
+  opacity: 0.9;
+}
+
+/* RESULT */
+.result {
+  margin-top: 15px;
+}
+
+footer {
+  text-align: center;
+  padding: 25px;
+  opacity: 0.7;
+}
+
+/* ARTICLE */
+article {
+  max-width: 900px;
+  margin: 60px auto;
+  padding: 30px;
+  background: var(--card);
+  border-radius: 18px;
+  border: 1px solid var(--border);
+}
+
+article h2, article h3 {
+  color: #7dd3fc;
+}
+
+article ul {
+  padding-left: 20px;
+}
+
+.toc {
+  background: rgba(0,0,0,0.25);
+  padding: 20px;
+  border-radius: 12px;
+  margin-bottom: 30px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>Binary Translator</h1>
+  <p>Convert Binary ↔ Text instantly — Powered by <strong>toolskits.github.io</strong></p>
+</header>
+
+<div class="container">
+  <label><strong>Input (Binary or Text)</strong></label>
+  <textarea id="input" placeholder="Paste binary (e.g. 01001000 01101001) or text (Hello)"></textarea>
+
+  <div class="buttons">
+    <button onclick="binaryToText()">Binary → Text</button>
+    <button onclick="textToBinary()">Text → Binary</button>
+    <button class="secondary" onclick="autoDetect()">Auto Detect</button>
+    <button class="secondary" onclick="clearAll()">Clear</button>
+    <button class="secondary" onclick="copyResult()">Copy Result</button>
+  </div>
+
+  <div class="result">
+    <label><strong>Output</strong></label>
+    <textarea id="output" readonly></textarea>
+  </div>
+</div>
+
+<article>
+<h2>Binary Translator – Complete Guide</h2>
+
+<div class="toc">
+<strong>Table of Contents</strong>
+<ul>
+<li>What is Binary Code?</li>
+<li>What is ASCII?</li>
+<li>Binary to Text Conversion Explained</li>
+<li>Text to Binary Conversion Explained</li>
+<li>Why Use Our Binary Translator?</li>
+<li>Real-World Applications</li>
+<li>How Computers Use Binary</li>
+<li>Common Binary Mistakes</li>
+<li>Security & Privacy</li>
+<li>Why toolskits.github.io?</li>
+</ul>
+</div>
+
+<h3>What is Binary Code?</h3>
+<p>
+Binary code is the most fundamental language of computers. It consists of only two digits: <strong>0</strong> and <strong>1</strong>.
+These digits represent electrical states — off and on. Every program, website, image, or video you see is ultimately reduced to binary data.
+</p>
+
+<h3>What is ASCII?</h3>
+<p>
+ASCII (American Standard Code for Information Interchange) is a character encoding standard.
+Each letter, number, or symbol is assigned a unique binary value.  
+For example:
+</p>
+<ul>
+<li>A → 01000001</li>
+<li>B → 01000010</li>
+<li>Space → 00100000</li>
+</ul>
+
+<h3>Binary to Text Conversion Explained</h3>
+<p>
+When converting binary to text, the binary string is split into 8-bit chunks (bytes).
+Each byte is then converted to its decimal value and mapped to the corresponding ASCII character.
+Our tool performs this instantly and accurately.
+</p>
+
+<h3>Text to Binary Conversion Explained</h3>
+<p>
+In text-to-binary conversion, each character is transformed into its ASCII decimal value,
+then converted into an 8-bit binary number.  
+For example:
+</p>
+<p><strong>Hello</strong> → 01001000 01100101 01101100 01101100 01101111</p>
+
+<h3>Why Use Our Binary Translator?</h3>
+<ul>
+<li>⚡ Instant live conversion</li>
+<li>🔐 Runs fully in your browser (no data sent)</li>
+<li>📱 Mobile friendly</li>
+<li>🧠 Auto detection</li>
+<li>🚀 Optimized for GitHub Pages</li>
+</ul>
+
+<h3>Real-World Applications</h3>
+<p>
+Binary translators are widely used in programming education, cybersecurity, networking,
+embedded systems, digital forensics, and data encoding.
+</p>
+
+<h3>How Computers Use Binary</h3>
+<p>
+At the hardware level, CPUs process binary instructions. Memory stores binary values.
+Even high-level languages like JavaScript or Python are eventually compiled into binary machine code.
+</p>
+
+<h3>Common Binary Mistakes</h3>
+<ul>
+<li>Missing spaces between bytes</li>
+<li>Using non-binary digits</li>
+<li>Incorrect ASCII length</li>
+</ul>
+
+<h3>Security & Privacy</h3>
+<p>
+This tool works entirely offline in your browser. No input is stored or transmitted.
+Your data remains fully private.
+</p>
+
+<h3>Why toolskits.github.io?</h3>
+<p>
+toolskits.github.io is dedicated to providing fast, clean, and useful online tools with
+zero distractions. Our goal is to build the largest free toolkit on GitHub Pages.
+</p>
+
+</article>
+
+<footer>
+© 2026 toolskits.github.io – Free Online Tools
+</footer>
+
+<script>
+function binaryToText() {
+  const input = document.getElementById("input").value.trim();
+  const bytes = input.split(/\s+/);
+  let result = "";
+  for (let b of bytes) {
+    if (!/^[01]{8}$/.test(b)) {
+      document.getElementById("output").value = "Invalid binary format.";
+      return;
+    }
+    result += String.fromCharCode(parseInt(b, 2));
+  }
+  document.getElementById("output").value = result;
+}
+
+function textToBinary() {
+  const input = document.getElementById("input").value;
+  let result = "";
+  for (let char of input) {
+    result += char.charCodeAt(0).toString(2).padStart(8, "0") + " ";
+  }
+  document.getElementById("output").value = result.trim();
+}
+
+function autoDetect() {
+  const input = document.getElementById("input").value.trim();
+  if (/^[01\s]+$/.test(input)) {
+    binaryToText();
+  } else {
+    textToBinary();
+  }
+}
+
+function clearAll() {
+  document.getElementById("input").value = "";
+  document.getElementById("output").value = "";
+}
+
+function copyResult() {
+  const output = document.getElementById("output");
+  output.select();
+  document.execCommand("copy");
+}
+</script>
+
+</body>
+</html>
